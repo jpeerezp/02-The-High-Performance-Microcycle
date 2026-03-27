@@ -48,7 +48,7 @@ Matchday Concluded (MD)
 
 | File | Prompt | Status |
 |------|--------|--------|
-| [P05-The-Recovery-Analysis.md] | Choosing the metabolic recovery path. | ✅ Tested - v1.1 |
-| [P06-The-Readiness-Convergence.md] | Merging physical and neural readiness signals. | ✅ Tested - v1.0 |
-| [P07-The-Tactical-Analysis.md] | Mapping tactical intent against squad logistics. | ✅ Tested -  v1.0` |
-| [P08-The-Squad-List.md] | Generating the "Traveling 18" roster. | ✅ Tested -  v1.0 |
+| `[P05-The-Recovery-Analysis.md]` | Choosing the metabolic recovery path. | ✅ Tested - v1.1 |
+| `[P06-The-Readiness-Convergence.md]` | Merging physical and neural readiness signals. | ✅ Tested - v1.0 |
+| `[P07-The-Tactical-Analysis.md]` | Mapping tactical intent against squad logistics. | ✅ Tested -  v1.0` |
+| `[P08-The-Squad-List.md]` | Generating the "Traveling 18" roster. | ✅ Tested -  v1.0 |
