@@ -1,49 +1,54 @@
-# 📂 01 — The High-Performance Microcycle
+# 📂 02 — The High-Performance Microcycle
 
-**Business function:** Strategic Asset Digitalization & Baseline Performance Calibration.
+**Business function:** Workforce Optimization & Fatigue Mitigation.
 
-**Trigger:** Pre-season Onboarding or the commencement of a new Competitive Microcycle.
+**Trigger:** Post game recovery and pre-game preparation.
 
-**Prompts in this section:** P01, P02, P03, P04 
+**Prompts in this section:** P05, P06, P07, P08 
 
 ---
 
 ## Section Purpose
 
-The purpose of this section is to establish the baseline for a full digital analysis of every athlete in the squad. By synthesizing physical, tactical, and cognitive data, we create a high-fidelity Digital Twin. This baseline acts as the absolute reference point; without these pillars, the system cannot accurately measure "decay" or "recovery" in Section 02. 
+The purpose of this section is to move an asset from post-match exhaustion back to peak performance. This section is critical for preventing soft-tissue injuries during congested 5-day cycles by matching his specific recovery needs to the player's tactical workload.
+
+---
 
 ## Chain Diagram
 
 ```
-New Player Asset Onboarding 
+Matchday Concluded (MD)
         │
         ▼
-   P01 · Digital Twin Creation     (Structural Baseline & Visualization)
+   P05 · Recovery Pathways       (Metabolic & Muscle Clearance — MD+1)
         │
         ▼
-   P02 · The Physical Pillar       (Max Velocity, Eccentric Load, HRV)
+   P06 · Readiness Convergence   (The Green/Yellow/Red Filter — MD+2)
         │
         ▼
-   P03 · The Tactical Pillar       (Heatmaps, 1v1 Logic, Pressing Zones)
+   P07 · Tactical Logistics      (Adjusting Drills to Physical Caps — MD+3)
         │
         ▼
-   P04 · The Cognitive Pillar      (Neural Snap, Emotional Resilience)
+   P08 · The Traveling 18        (Final Roster Manifest — MD-1)
 ```
+---
 
 ## Human-in-the-Loop Points
 
 | Step | Human action required |
 |------|-----------------------|
-| P01 output | High-Performance Director reviews the data integrity of the Digital Twin. |
-| P02 output | Lead Sports Scientist validates the physical thresholds. |
-| P03 output | Tactical Analyst confirms the Game Model aligns with the player's profile. |
-| P03 output | Neuro-Analyst approves the baseline ""Neural Snap"" scores.|
+| P05 output | Head Physiotherapist validates the chosen recovery path. |
+| P06 output | Sports Scientist reviews the HRV/Neural "Convergence" to set training load caps. |
+| P07 output | Tactical Analyst and Head Coach negotiate pitch dimensions to protect "Yellow Light" players. |
+| P08 output | Technical Director and Head Coach sign off on the final 18-man travel manifest.|
+
+---
 
 ## Prompts
 
 | File | Prompt | Status |
 |------|--------|--------|
-| [P01-Creation-of-a-Digital-Twin.md] | A visualization of a Digital Twin | ✅ Tested — v1.2 |
-| [P02-The-Physical-Pillar.md] | Introducing the physical data | ✅ Tested — v1.1 |
-| [P03-The-Technical-and-Tactical-Pillars.md] | Introducing the technical and tactical data | ✅ Tested — v1.0 |
-| [P04-The-Cognitive-and-Emotional-Pillars.md]| Introducing the cognitive and emotional data | ✅ Tested — v1.0 |
+| [P05-The-Recovery-Analysis.md] | Choosing the metabolic recovery path. | ✅ Tested - v1.1 |
+| [P06-The-Readiness-Convergence.md] | Merging physical and neural readiness signals. | ✅ Tested - v1.0 |
+| [P07-The-Tactical-Analysis.md] | Mapping tactical intent against squad logistics. | ✅ Tested -  v1.0` |
+| [P08-The-Squad-List.md] | Generating the "Traveling 18" roster. | ✅ Tested -  v1.0 |
